@@ -144,7 +144,7 @@ En Proceso...
 
 **Tecnologías**
 
-React, PostgreSql, FastAPI, Leaflet
+React • PostgreSql • FastAPI • Leaflet
 
 <br>
 
