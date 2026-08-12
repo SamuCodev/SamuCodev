@@ -138,13 +138,13 @@ HTML • CSS • JavaScript • LocalStorage
 
 <td width="50%" valign="top">
 
-## 👤 MySpace
+## 🏠 CuidaCasa
 
 En Proceso...
 
 **Tecnologías**
 
-HTML • CSS • JavaScript • LocalStorage
+React, PostgreSql, FastAPI, Leaflet
 
 <br>
 
@@ -156,7 +156,7 @@ HTML • CSS • JavaScript • LocalStorage
 
 <td width="50%">
 
-<img src="https://placehold.co/500x300/111827/3B82F6?text=MySpace" width="100%"/>
+<img src="https://placehold.co/500x300/111827/3B82F6?text=CuidaCasa" width="100%"/>
 
 </td>
 
