@@ -116,7 +116,7 @@ HTML • CSS • JavaScript • LocalStorage
 
 <br>
 
-<a href="https://github.com/SamuCodev/To-Doo-App">
+<a href="https://github.com/SamuCodev/ToDoo">
 🔗 Ver repositorio
 </a>
 
@@ -148,7 +148,7 @@ React • PostgreSql • FastAPI • Leaflet
 
 <br>
 
-<a href="https://github.com/SamuCodev/MySpace">
+<a href="https://github.com/SamuCodev/CuidaCasa">
 🔗 Ver repositorio
 </a>
 
