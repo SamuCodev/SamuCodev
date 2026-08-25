@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SamuCodev/SamuCodev/main/banner.png" width="100%" alt="Banner"/>
-
 # 👋 ¡Hola! Soy Samuel David
 
 ### Estudiante de Análisis y Desarrollo de Software (ADSO)
