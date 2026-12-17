@@ -35,7 +35,7 @@ Mi objetivo es convertirme en un **Desarrollador Full Stack**, creando aplicacio
 ## Frontend
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind"/>
 </p>
 
 ## Herramientas
@@ -47,14 +47,14 @@ Mi objetivo es convertirme en un **Desarrollador Full Stack**, creando aplicacio
 ## Proximos pasos
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,postgresql,java,spring,docker"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,postgresql,java,spring,docker"/>
 </p>
 
 ---
 
 # 🎯 Actualmente
 
-- 📚 Aprendiendo **React** y **Node.js**.
+- 📚 Aprendiendo **React** y **FastApi**.
 - ⚡ Mejorando mis fundamentos en **JavaScript**.
 - 🧠 Practicando lógica de programación.
 - 🚀 Construyendo proyectos para mi portafolio.
@@ -180,16 +180,6 @@ React • PostgreSql • FastAPI • Leaflet
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=SamuCodev&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Actividad
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamuCodev&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
